@@ -1,0 +1,12 @@
+{
+  "source_sha256": "1ed0c19e79ab9aeac2ad32611a6828eea7979ce2f5e2749bb98848da885e4151",
+  "master_sha256": "50f509c762cdf545b1b5279153308475d177b78b341e464b92659f7a7c9f4cbf",
+  "layout_signature": "08d94231d31932f0220e813428fdc87f9fc285cc4056af5a9b9d3e5776eae029",
+  "table_count": 8,
+  "member_slots": 6,
+  "paper_twips": [
+    12240,
+    15840
+  ],
+  "note": "原 Word 的实际 Letter 纸型；未重新设计，未捆绑历史内容或字体"
+}

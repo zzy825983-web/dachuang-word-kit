@@ -1,0 +1,4 @@
+interface:
+  display_name: "大创原版 Word"
+  short_description: "保留原申报书边框、表格与字体，整理材料并通过 Microsoft Word 导出 PDF"
+  default_prompt: "使用 $dachuang-word，按照实验室原 Word 母版整理项目材料，保留原样式，检查篇幅与预算并生成 Word 和 PDF。"

@@ -1,0 +1,49 @@
+{
+  "profile": "lab-standard",
+  "ranges": {
+    "summary": {
+      "min": 300,
+      "max": 500
+    },
+    "purpose": {
+      "min": 600,
+      "max": 1000
+    },
+    "content": {
+      "min": 1000,
+      "max": 1800
+    },
+    "related_work": {
+      "min": 1200,
+      "max": 2000
+    },
+    "innovation": {
+      "min": 600,
+      "max": 1000
+    },
+    "route": {
+      "min": 2500,
+      "max": 4000
+    },
+    "schedule": {
+      "min": 400,
+      "max": 800
+    },
+    "foundation": {
+      "min": 800,
+      "max": 1400
+    },
+    "background.leader_experience": {
+      "min": 0,
+      "max": 400
+    },
+    "background.advisor_projects": {
+      "min": 0,
+      "max": 600
+    },
+    "background.advisor_support": {
+      "min": 0,
+      "max": 400
+    }
+  }
+}

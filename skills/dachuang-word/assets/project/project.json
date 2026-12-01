@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "project": {
+    "title": "待补充",
+    "level": "待补充",
+    "type": "创新训练项目",
+    "discipline_primary": "待补充",
+    "discipline_secondary": "待补充",
+    "college": "待补充",
+    "major_class": "待补充",
+    "apply_date": "待补充",
+    "start_month": "待补充",
+    "end_month": "待补充",
+    "summary": "待补充：概括研究问题、研究内容、方法与预期成果。"
+  },
+  "leader": {
+    "name": "待补充",
+    "student_id": "待补充",
+    "phone": "待补充",
+    "gender": "待补充",
+    "ethnicity": "待补充",
+    "birth_month": "待补充"
+  },
+  "advisors": [
+    {
+      "name": "待补充",
+      "unit": "待补充",
+      "title": "待补充",
+      "phone": "待补充"
+    }
+  ],
+  "members": [
+    {
+      "name": "待补充",
+      "student_id": "待补充",
+      "major_class": "待补充",
+      "college": "待补充",
+      "role": "负责人；待补充分工"
+    }
+  ],
+  "budget": {
+    "total": 0,
+    "first_stage": 0,
+    "second_stage": 0,
+    "items": [
+      {
+        "category": "business",
+        "name": "计算、分析、测试费",
+        "amount": 0,
+        "first_stage": 0,
+        "second_stage": 0,
+        "purpose": ""
+      },
+      {
+        "category": "business",
+        "name": "能源动力费",
+        "amount": 0,
+        "first_stage": 0,
+        "second_stage": 0,
+        "purpose": ""
+      },
+      {
+        "category": "business",
+        "name": "会议、差旅费",
+        "amount": 0,
+        "first_stage": 0,
+        "second_stage": 0,
+        "purpose": ""
+      },
+      {
+        "category": "business",
+        "name": "文献检索费",
+        "amount": 0,
+        "first_stage": 0,
+        "second_stage": 0,
+        "purpose": ""
+      },
+      {
+        "category": "business",
+        "name": "论文出版费",
+        "amount": 0,
+        "first_stage": 0,
+        "second_stage": 0,
+        "purpose": ""
+      },
+      {
+        "category": "equipment",
+        "name": "仪器设备购置费",
+        "amount": 0,
+        "first_stage": 0,
+        "second_stage": 0,
+        "purpose": ""
+      },
+      {
+        "category": "trial",
+        "name": "实验装置试制费",
+        "amount": 0,
+        "first_stage": 0,
+        "second_stage": 0,
+        "purpose": ""
+      },
+      {
+        "category": "materials",
+        "name": "材料费",
+        "amount": 0,
+        "first_stage": 0,
+        "second_stage": 0,
+        "purpose": ""
+      }
+    ]
+  },
+  "background": {
+    "leader_experience": "待补充",
+    "advisor_projects": "待补充",
+    "advisor_support": "待补充"
+  }
+}
